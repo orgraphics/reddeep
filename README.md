@@ -17,6 +17,12 @@ This project was built and vibe-coded with **OR**.
 - **Chat** — Ask follow-up questions about the discussion using RAG-based context retrieval
 - **Export** — Save discussions and reports as `.md` files
 - **Local or Cloud** — Works with local Ollama or cloud Google Gemini
+<img width="2485" height="1542" alt="Screenshot 2026-07-19 213745" src="https://github.com/user-attachments/assets/2f830506-556d-4d1e-afb8-b80da68d49d0" />
+---
+
+
+https://github.com/user-attachments/assets/fd5c987d-2ca3-4399-a09c-788d6ab4676b
+
 
 ---
 
