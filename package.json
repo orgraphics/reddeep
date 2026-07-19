@@ -1,0 +1,27 @@
+{
+  "name": "reddeep",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reddit Discussion Analyzer with AI-powered insights using Ollama and Google Gemini",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build && node scripts/build-content.cjs",
+    "build:quick": "vite build && node scripts/build-content.cjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.2.2",
+    "autoprefixer": "^10.5.4",
+    "esbuild": "^0.28.1",
+    "postcss": "^8.5.20",
+    "tailwindcss": "^3.4.19",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  },
+  "dependencies": {
+    "dompurify": "^3.4.12",
+    "highlight.js": "^11.11.1",
+    "markdown-it": "^14.3.0"
+  }
+}
